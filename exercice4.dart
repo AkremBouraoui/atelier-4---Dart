@@ -27,3 +27,19 @@ class Film extends Media {
     print("Ceci est un Film : $titre (${dureeMinutes} min).");
   }
 }
+
+void main() {
+  List<Media> catalogue = [
+    Livre("Curva Nord Constantine", "Loca Ragazzi"),
+    Livre("Le Maroc et l'algerie", "Les Frères"),
+    Livre("Nedjma", "Kateb Yacine"),
+    Film("Titanic", 130),
+    Film("Constantine", 90),
+    Film("Boreal", 60),
+  ];
+
+  for (var media in catalogue) {
+    media.afficherType();
+  }
+}
+
