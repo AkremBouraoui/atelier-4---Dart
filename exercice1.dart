@@ -13,3 +13,13 @@ class Couleur {
     print("R: $r, V: $g, B: $b");
   }
 }
+
+void main() {
+  var r = Couleur.rouge();
+  var v = Couleur.vert();
+  var b = Couleur.bleu();
+
+  r.afficherCouleur();
+  v.afficherCouleur();
+  b.afficherCouleur();
+}
