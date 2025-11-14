@@ -1,5 +1,3 @@
-import 'dart:math';
-
 class Compte {
   double _solde;
   final String numeroCompte;
