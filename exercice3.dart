@@ -20,4 +20,10 @@ class Compte {
   }
 }
 
+void main() {
+  var compte01 = Compte("300150527");
+  compte01.depot(150);
+
+  print("Solde actuel : ${compte01._solde}");
+}
 
