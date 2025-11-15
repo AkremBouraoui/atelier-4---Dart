@@ -37,6 +37,21 @@ void main() {
   l1.afficherInfos();
   l2.afficherInfos();
   l3.afficherInfos();
+
+  var r1 = Roman("Nedjma", "Kateb yacine", "Roman algérien");
+  var r2 = Roman("La Colline Oubliée", "Hocine Bouraoui", "Classique");
+  var r3 = Roman("Algerie", "Taboun", "Poulitique");
+
+  r1.afficherInfos();
+  r1.afficherGenre();
+
+  r2.afficherInfos();
+  r2.afficherGenre();
+
+  r3.afficherInfos();
+  r3.afficherGenre();
+
+  Livre.afficherTotal();
 }
 
 
